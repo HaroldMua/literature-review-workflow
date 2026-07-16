@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Review Workflow"
+  short_description: "Open paper search to cited review."
+  default_prompt: "Use $literature-review-workflow to search open literature, download open-access PDFs, build an evidence table, and draft a review."
